@@ -33,27 +33,6 @@ Data → Training → Model Saving → Frontend UI → Backend API → Deploymen
 
 ---
 
-## 📂 Project Structure
-
-index-price-ml-app/
-│
-├── app.py # Flask backend
-├── model.pkl # Trained ML model
-├── requirements.txt # Dependencies
-│
-├── templates/ # HTML frontend
-│ ├── base.html
-│ ├── welcome.html
-│ ├── login.html
-│ └── predict.html
-│
-└── static/
-├── css/
-│ └── styles.css # Custom glowing UI theme
-└── js/
-└── main.js
-
-
 ---
 
 ## 🛠 Installation (Run Locally)
@@ -68,6 +47,14 @@ python -m venv .venv
 pip install -r requirements.txt
 python app.py
 
+✔ Live App Link
+
+Example:
+
+Live App: https://index-price-ml-app.onrender.com/
 
 
+✔ Project Description
+A full-stack ML app that predicts stock index price using Multiple Linear Regression.
+Built with Flask, HTML/CSS, Bootstrap, and deployed on Render.
 
