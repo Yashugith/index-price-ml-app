@@ -1,0 +1,73 @@
+# 📈 Index Price Prediction Web App  
+A complete **Machine Learning + Full-Stack Web Application** built using **Flask**, **HTML/CSS**, and **Bootstrap**, deployed on **Render**.  
+The app predicts **Index Price** using a trained **Linear Regression model** based on:
+
+- `interest_rate`
+- `unemployment_rate`
+
+This project demonstrates the full ML workflow:
+Data → Training → Model Saving → Frontend UI → Backend API → Deployment.
+
+---
+
+## 🚀 Features
+
+### 🧠 Machine Learning
+- Trained on economic index data  
+- Features: *interest rate* and *unemployment rate*  
+- Model used: **Linear Regression** (scikit-learn)  
+- Saved as `model.pkl`
+
+### 🌐 Full-Stack Web Application
+- Flask backend with prediction route  
+- Beautiful modern UI (dark theme + glowing buttons + animations)  
+- Welcome page  
+- Login page  
+- Prediction form  
+- Dynamic result display  
+
+### ☁ Deployment
+- Fully deployed on **Render (Free Tier)**  
+- Automatic deployment on every Git push  
+- Gunicorn used as production server  
+
+---
+
+## 📂 Project Structure
+
+index-price-ml-app/
+│
+├── app.py # Flask backend
+├── model.pkl # Trained ML model
+├── requirements.txt # Dependencies
+│
+├── templates/ # HTML frontend
+│ ├── base.html
+│ ├── welcome.html
+│ ├── login.html
+│ └── predict.html
+│
+└── static/
+├── css/
+│ └── styles.css # Custom glowing UI theme
+└── js/
+└── main.js
+
+
+---
+
+## 🛠 Installation (Run Locally)
+
+### 1️⃣ Clone the repository
+
+```bash
+git clone https://github.com/<your-username>/index-price-ml-app.git
+cd index-price-ml-app
+python -m venv .venv
+.\.venv\Scripts\activate
+pip install -r requirements.txt
+python app.py
+
+
+
+
